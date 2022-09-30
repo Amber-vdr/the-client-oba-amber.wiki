@@ -1,9 +1,8 @@
-##  :file_folder: Algemene informatie
+##:file_folder: Algemene informatie
 * Uitvoerende: Amber v/d Reijden
 * Datum: 05-09-2022
-* Project: your-tribe-profile-card
-
-## :open_file_folder: Achtergrondinformatie
+* Project: the_client
+##:open_file_folder: Achtergrondinformatie
 Eerstejaars studenten van de opleiding FDND hadden de opdracht om een eigen visitekaartje te maken. De squad-leaders hebben al vooraf een visitekaartje gemaakt, en van daaruit konden we gaan experimenteren. Hierin wordt allemaal informatie over mij laten zien en kun je contact met me opnemen en meer over mij te weten komen.
 
 ## :books: Opdrachtomschrijving
