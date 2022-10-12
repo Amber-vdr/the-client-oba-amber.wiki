@@ -1,4 +1,4 @@
-Na de analyse, ben ik door gegaan met het schetsen van verschillende ontwerpen van mijn visitekaartje.
+Na de analyse, ben ik door gegaan met het schetsen van verschillende ontwerpen van een nieuwe mijn oba omgeving met boekentips.
 
 ## 1️⃣ Schetsen
 ### 📃 Papier
