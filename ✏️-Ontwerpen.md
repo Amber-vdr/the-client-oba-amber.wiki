@@ -2,15 +2,12 @@ Na de analyse, ben ik door gegaan met het schetsen van verschillende ontwerpen v
 
 ## 1️⃣ Schetsen
 ### 📃 Papier
+Voordat ik ben begonnen met het schetsen, heb ik inspiratie opgedaan door verschillende boeken websites te bezoeken. Zo had ik een idee hoe de verschillende boeken worden laten zien op een website. Denk hierbij aan sites waar ze boeken verkopen en andere bibliotheken. Na wat research, ben ik begonnen met het schetsen van 8 verschillende ontwerpen van een nieuwe 'Mijn OBA' omgeving waar je ook de boekentips ziet. Hieronder zijn de resultaten van mijn ontwerpen:
 
-### **Versie 1**
-Hier had ik gezocht naar inspiratie op Pinterest. Ik had de gedachte om een echt 'bedrijf' kaartje te maken, maar dan gedigitaliseerd. Toch had ik het gevoel dat er een hoop informatie niet verwerkt kan worden op zo'n klein kaartje en begon ik verder te ontwerpen naar een geschikter design. Ook hadden we een workshop gekregen over Visual Interface Design. Hier stond de visuele hiërarchie centraal. Dit houdt in dat alle belangrijke informatie in het visitekaartje, gehighlight moest worden. Welke informatie op je visitekaartje is belangrijk voor iemand die voor het eerst je visitekaartje bekijkt? Dat heb ik met een gele marker gemarkeerd. 
-
-### **Versie 2 & 3**
-Zoals je kan zien heb ik verder door geëxperimenteerd met andere ontwerpen voor mijn visitekaartje. Ik heb gemarkeerd dat mijn naam en foto een zeer belangrijk onderdeel is van de visuele hiërarchie.
-
-### **Versie 4 & 5**
-Nu werd het iets lastiger. Binnen een bepaalde tijd moest ik enkele verschillende designs klaar hebben, dit is het resultaat ervan. Ik heb gekozen voor vooral witregels bij mijn naam, zo weet je om wie het gaat en staat mijn naam centraal.
+![OBA-ontwerpen](https://user-images.githubusercontent.com/112861033/195618273-0c5a015c-e72e-47cf-b97d-83c99c8d69a5.jpeg)
 
 ### **Definitieve schets**
-Dit is mijn definitieve ontwerp van mijn visitekaartje. Ik heb al enkele dingen verteld over waarom ik voor bepaalde onderdelen heb gekozen. Wat misschien nog onduidelijk is, is waar komt de rest van de inhoud? Het vak was te klein, maar de rest van de inhoud komt onder het kopje 'Waarom DFND?'. 
+
+![Definitief-ontwerp-oba](https://user-images.githubusercontent.com/112861033/195619803-9e659add-0690-47b8-b030-cae9efb29048.jpeg)
+
+Uiteindelijk heb ik van de 8 ontwerpen gekozen voor ontwerp nummer 6. Ik wilde mezelf een uitdaging geven en niet voor het simpelste ontwerp gaan. Ik had ook voor dit ontwerp gekozen omdat direct na het inloggen bij de oba, zie je je persoonlijke boekentips met daaronder boeken die je recent hebt geleend. 
