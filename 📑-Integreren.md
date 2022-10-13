@@ -1,1 +1,1 @@
-Van wat ik tot nu toe begrijp, is integreren je project online zetten? Zo ja, dan heb ik dit gedaan door updates van mijn visitekaartje te pushen in GitHub.
+Het project staat online en werkt ook zoals het zou moeten. Je kunt het zowel op de desktop maar ook op de mobiel gebruiken.
