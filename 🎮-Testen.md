@@ -1,1 +1,1 @@
-Het testen vond ik ook een belangrijk onderdeel bij het project. Zo kon ik zien of bepaalde elementen goed passen bij mijn visitekaartje. Zoals de knop bijvoorbeeld, dit heb ik nog niet eerder gedaan en moet ik dus continu testen om mijn resultaat te behalen.
+Tijdens het bouwen heb ik enorm veel getest. Ik heb zelf nauwelijks eerder gewerkt met JavaScript en moest dus constant testen om te kijken of alles werkte. In het begin werkte veel dingen niet, ook mijn media queries niet. Na veel aanpassingen en opnieuw te testen, werkt alles zoals ik het wilde.
