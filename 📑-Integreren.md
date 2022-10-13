@@ -1,1 +1,1 @@
-Het project staat online en werkt ook zoals het zou moeten. Je kunt het zowel op de desktop maar ook op de mobiel gebruiken.
+Het project staat online en werkt ook zoals het zou moeten. Je kunt het zowel op de desktop, maar ook op de mobiel gebruiken.
